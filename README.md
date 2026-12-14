@@ -27,6 +27,15 @@ Stop pasting production or staging SQL logs into unknown backend servers just to
 - [How to Fix Missing Hibernate BasicBinder Logs in Spring Boot 3](https://creapocket.xyz/blog/fix-hibernate-basicbinder-spring-boot-3-sql-logging.html)
 - [Convert MyBatis Preparing & Parameters Logs to Runnable SQL](https://creapocket.xyz/blog/mybatis-preparing-parameters-to-runnable-sql.html)
 
+## Maven `pom.xml` ↔ Gradle & Version Catalog Converter
+
+> 🔗 **Try it online:** [https://creapocket.xyz/maven-gradle-converter.html](https://creapocket.xyz/maven-gradle-converter.html)
+
+Convert full `pom.xml` files or single `<dependency>` snippets into **Gradle Groovy (`build.gradle`)**, **Kotlin DSL (`build.gradle.kts`)**, or **Gradle Version Catalog (`libs.versions.toml`)** locally in your browser—handling scopes, Lombok `annotationProcessor`, `<exclusions>`, BOMs, and `${property}` variables.
+
+**Related Guide:**
+- [How to Convert Maven pom.xml to Gradle (Groovy, Kotlin DSL & libs.versions.toml)](https://creapocket.xyz/blog/convert-pom-xml-to-build-gradle-kts-and-version-catalogs.html)
+
 ## 2. Batch Folder Image Compressor & Resizer
 
 > 🔗 **Try it online:** [https://creapocket.xyz/image-compressor.html](https://creapocket.xyz/image-compressor.html)
